@@ -1,0 +1,25 @@
+{
+  "name": "@where-org/where-mcp",
+  "version": "0.1.1",
+  "description": "where-mcp is an MCP server that provides CRUD operations for where-server",
+  "license": "MIT",
+  "author": "Masafumi Sasahara <masafumi@sashara.io> (https://github.com/masafumi-sasahara/)",
+  "homepage": "https://where-org.com/",
+  "bin": {
+    "where-mcp": "./bin/where-mcp.js"
+  },
+  "scripts": {
+    "start": "NODE_ENV=$npm_config_mode node ./bin/where-mcp.js",
+    "dev": "NODE_ENV=$npm_config_mode node --watch ./bin/where-mcp.js --no-readonly",
+    "inspect": "HOST=localhost npx @modelcontextprotocol/inspector node ./bin/where-mcp.js --no-readonly --transport=stdio"
+  },
+  "keywords": [
+    "where-mcp"
+  ],
+  "type": "module",
+  "dependencies": {
+    "@where-org/where-bridge-app-mcp": "^1.0.0",
+    "@where-org/where-client": "^2.0.0",
+    "@where-org/where-common": "^2.0.1"
+  }
+}

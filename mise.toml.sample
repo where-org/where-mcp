@@ -1,0 +1,2 @@
+[env]
+WHERE_SERVER_URL = "http://localhost:5570/where/v2/server"

@@ -1,0 +1,10 @@
+services:
+  where-mcp-http:
+    container_name: where-mcp-http
+    build: .
+    image: where-mcp-http
+    restart: unless-stopped
+    ports:
+      - "5590:5590"
+    environment:
+      - WHERE_SERVER_URL
