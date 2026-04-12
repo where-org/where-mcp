@@ -1,4 +1,4 @@
-{
+e
   "name": "@where-org/where-mcp",
   "version": "0.1.1",
   "description": "where-mcp is an MCP server that provides CRUD operations for where-server",
@@ -18,8 +18,8 @@
   ],
   "type": "module",
   "dependencies": {
-    "@where-org/where-bridge-app-mcp": "^1.0.0",
-    "@where-org/where-client": "^2.0.0",
+    "@where-org/where-bridge-app-mcp": "^1.0.2",
+    "@where-org/where-client": "^2.0.2",
     "@where-org/where-common": "^2.0.1"
   }
 }

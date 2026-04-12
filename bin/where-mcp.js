@@ -21,7 +21,7 @@ const main = async () => {
   });
 
   const { readonly, transport } = values,
-        [url = process.env.WHERE_SERVER_URL] = positionals;
+        [url = process.env.WHERE_SERVER_URL, apiKey = process.env.WHERE_SERVER_API_KEY] = positionals;
 
   if (!allowedTransports.includes(transport)) {
     console.error(`Error: --transport must be one of: ${allowedTransports.join(', ')}`);
@@ -29,7 +29,7 @@ const main = async () => {
   }
 
   // mcp
-  const mcp = await where.createMcp({ url, readOnly: readonly, transport });
+  const mcp = await where.createMcp({ url, apiKey, readOnly: readonly, transport });
   await mcp.listen();
 
 };
