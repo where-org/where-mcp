@@ -1,13 +1,22 @@
-e
+{
   "name": "@where-org/where-mcp",
-  "version": "0.1.1",
-  "description": "where-mcp is an MCP server that provides CRUD operations for where-server",
+  "version": "1.0.0",
+  "description": "An MCP server that gives AI agents access to where-server",
   "license": "MIT",
-  "author": "Masafumi Sasahara <masafumi@sashara.io> (https://github.com/masafumi-sasahara/)",
+  "author": "Masafumi Sasahara <masafumi@sasahara.io> (https://github.com/masafumi-sasahara/)",
   "homepage": "https://where-org.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/where-org/where-mcp.git"
+  },
   "bin": {
     "where-mcp": "./bin/where-mcp.js"
   },
+  "files": [
+    "bin/",
+    "lib/",
+    "index.js"
+  ],
   "scripts": {
     "start": "NODE_ENV=$npm_config_mode node ./bin/where-mcp.js",
     "dev": "NODE_ENV=$npm_config_mode node --watch ./bin/where-mcp.js --no-readonly",
@@ -17,9 +26,12 @@ e
     "where-mcp"
   ],
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
-    "@where-org/where-bridge-app-mcp": "^1.0.2",
-    "@where-org/where-client": "^2.0.2",
-    "@where-org/where-common": "^2.0.1"
+    "@where-org/where-bridge-app-mcp": "1.1.0",
+    "@where-org/where-client": "2.1.1",
+    "@where-org/where-common": "2.1.0"
   }
 }
