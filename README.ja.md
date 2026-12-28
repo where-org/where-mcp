@@ -6,8 +6,6 @@
   <img src="https://raw.githubusercontent.com/where-org/where-mcp/main/.github/assets/where-mcp-logo.svg" alt="where-mcp" width="640">
 </p>
 
-<hr>
-
 <p align="center">
   <b>where-mcp</b> <i>An MCP server that gives AI agents access to where-server</i>
 </p>
