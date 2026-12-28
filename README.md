@@ -18,6 +18,9 @@
   <b>where-mcp</b> <i>An MCP server that gives AI agents access to where-server</i>
 </p>
 
+where-mcp is the MCP server for where-server.
+AI agents send queries to where-server through it.
+
 ## Getting Started
 
 ```sh
