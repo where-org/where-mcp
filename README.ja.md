@@ -18,7 +18,7 @@
   <b>where-mcp</b> <i>An MCP server that gives AI agents access to where-server</i>
 </p>
 
-where-mcp は、where-serverのMCPサーバーです。
+where-mcpは、where-serverのMCPサーバーです。
 AIエージェントがwhere-serverへ問い合わせを行います。
 
 ## はじめかた
