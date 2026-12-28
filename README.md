@@ -23,3 +23,45 @@
 ```sh
 claude mcp add --transport stdio where-mcp -- npx -y @where-org/where-mcp [WHERE_SERVER_URL]
 ```
+
+## Configuration
+
+```sh
+npx -y @where-org/where-mcp [WHERE_SERVER_URL] [WHERE_SERVER_API_KEY] [--no-readonly] [--transport=stdio|http]
+```
+
+| Argument | Environment variable | Description | Default |
+|---|---|---|---|
+| `WHERE_SERVER_URL` | `WHERE_SERVER_URL` | URL of the where-server app (e.g. `http://localhost:5570/where/v2/example`) | *(required)* |
+| `WHERE_SERVER_API_KEY` | `WHERE_SERVER_API_KEY` | API key, sent in the `X-API-Key` header | none |
+| `--no-readonly` | | Allow post, put and delete | read-only |
+| `--transport` | | `stdio`, or `http` (`POST /mcp` on port 5590) | `stdio` |
+
+Arguments take precedence over environment variables.
+
+### Claude Code
+
+```sh
+claude mcp add --transport stdio --env WHERE_SERVER_URL=[WHERE_SERVER_URL] --env WHERE_SERVER_API_KEY=[WHERE_SERVER_API_KEY] where-mcp -- npx -y @where-org/where-mcp
+```
+
+### JSON
+
+For `.mcp.json` (Claude Code) or `claude_desktop_config.json` (Claude Desktop):
+
+```json
+{
+  "mcpServers": {
+    "where-mcp": {
+      "command": "npx",
+      "args": ["-y", "@where-org/where-mcp"],
+      "env": {
+        "WHERE_SERVER_URL": "[WHERE_SERVER_URL]",
+        "WHERE_SERVER_API_KEY": "[WHERE_SERVER_API_KEY]"
+      }
+    }
+  }
+}
+```
+
+To allow post, put and delete, add `"--no-readonly"` to `args`.
